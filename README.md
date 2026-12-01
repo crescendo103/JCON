@@ -11,7 +11,7 @@
 
 ### 📄 기술 문서 PDF
 
-[ZombieRush 기술문서.pdf](https://github.com/user-attachments/files/31689988/ZombieRush.pdf)
+[ZombieRush.pdf](https://github.com/user-attachments/files/35649664/ZombieRush.pdf)
 
 ## 🎮 Game
 
